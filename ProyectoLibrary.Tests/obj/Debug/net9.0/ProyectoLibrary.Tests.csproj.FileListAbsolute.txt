@@ -100,3 +100,4 @@ C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary.Tests\obj\
 C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary.Tests\obj\Debug\net9.0\ProyectoLibrary.Tests.pdb
 C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary.Tests\obj\Debug\net9.0\ProyectoLibrary.Tests.genruntimeconfig.cache
 C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary.Tests\obj\Debug\net9.0\ref\ProyectoLibrary.Tests.dll
+C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary.Tests\obj\Debug\net9.0\ProyectoLibrary.Tests.sourcelink.json

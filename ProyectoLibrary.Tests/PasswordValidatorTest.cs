@@ -4,25 +4,27 @@ public class PasswordValidatorTest
 {
     [Theory]
     // Prueba casos válidos
-    [InlineData("Constraseña2026!", true)] 
-    [InlineData("aB1!5678", true)]          // Justo en el límite de 8
-    [InlineData("MuyLargaYValida@2026", true)]
+    [InlineData("Constraseña2026!", "VÁLIDA")] 
+    [InlineData("aB1!5678", "VÁLIDA")]
+    [InlineData("MuyLargaYValida@2026", "VÁLIDA")]
 
     // Prueba casos no válidos
-    [InlineData("contraseña2026!", false)] // Falta mayúscula
-    [InlineData("CONTRASEÑA2026!", false)] // Falta minúscula
-    [InlineData("contraseña!", false)]     // Falta dígito
-    [InlineData("Contraseña", false)]      // Falta símbolo
-    [InlineData("Contra!", false)]         // Muy corta
+    [InlineData("contraseña2026!", "INVÁLIDA")] 
+    [InlineData("CONTRASEÑA2026!", "INVÁLIDA")]
+    [InlineData("contraseña!", "INVÁLIDA")]
+    [InlineData("Contraseña", "INVÁLIDA")]
+    [InlineData("Contra!", "INVÁLIDA")]
 
     // Casos borde y entradas no válidas
-    [InlineData(null, false)]              // Entrada nula
-    [InlineData("", false)]                // String vacío
-    [InlineData("   ", false)]              // Solo espacios
-    [InlineData("Contraseña 2026!", false)] // Contiene espacio
-    public void IsValidPassword_VariousCases_ReturnsExpectedResult(string? password, bool expected)
+    [InlineData(null, "INVÁLIDA")]
+    [InlineData("", "INVÁLIDA")]
+    [InlineData("   ", "INVÁLIDA")]
+    [InlineData("Contraseña 2026!", "INVÁLIDA")]
+
+    public void IsValidPassword_VariousCases_ReturnsExpectedResult(string? password, string expected)
     {
-        bool result = PasswordValidator.IsValidPassword(password);
+        string result = PasswordValidator.IsValidPassword(password);
+        
         Assert.Equal(expected, result);
     }
 }

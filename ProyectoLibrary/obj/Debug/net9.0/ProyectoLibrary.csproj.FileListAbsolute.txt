@@ -9,3 +9,4 @@ C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\obj\Debug\
 C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\obj\Debug\net9.0\refint\ProyectoLibrary.dll
 C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\obj\Debug\net9.0\ProyectoLibrary.pdb
 C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\obj\Debug\net9.0\ref\ProyectoLibrary.dll
+C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\obj\Debug\net9.0\ProyectoLibrary.sourcelink.json
