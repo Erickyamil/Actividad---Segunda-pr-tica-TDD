@@ -1,0 +1,11 @@
+C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\bin\Debug\net9.0\ProyectoLibrary.deps.json
+C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\bin\Debug\net9.0\ProyectoLibrary.dll
+C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\bin\Debug\net9.0\ProyectoLibrary.pdb
+C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\obj\Debug\net9.0\ProyectoLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\obj\Debug\net9.0\ProyectoLibrary.AssemblyInfoInputs.cache
+C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\obj\Debug\net9.0\ProyectoLibrary.AssemblyInfo.cs
+C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\obj\Debug\net9.0\ProyectoLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\obj\Debug\net9.0\ProyectoLibrary.dll
+C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\obj\Debug\net9.0\refint\ProyectoLibrary.dll
+C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\obj\Debug\net9.0\ProyectoLibrary.pdb
+C:\Users\Erick Rodríguez\Documents\PasswordValidator\ProyectoLibrary\obj\Debug\net9.0\ref\ProyectoLibrary.dll
