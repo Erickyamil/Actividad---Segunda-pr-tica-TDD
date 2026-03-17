@@ -2,15 +2,12 @@
 
 namespace ProyectoLibrary;
 
-public static class PasswordValidator
+public static partial class PasswordValidator
 {
-    private static readonly Regex PasswordRegex = new (
-        @"^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[!@#$%]).{8,}$", 
-        RegexOptions.Compiled
-    );
+    // Usamos una expresión y el motor Regex.
+    [GeneratedRegex(@"^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[!@#$%])\S{8,}$")]
+    private static partial Regex MyPasswordRegex();
 
-    public static bool IsValidPassword(string password)
-    {
-        return PasswordRegex.IsMatch(password);
-    }
+    public static bool IsValidPassword(string? password) =>
+        !string.IsNullOrWhiteSpace(password) && MyPasswordRegex().IsMatch(password);
 }
